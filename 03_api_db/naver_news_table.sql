@@ -9,3 +9,10 @@ create table naver_news (
     created_at datetime default (current_timestamp)
 );
 
+-- delete from naver_news;
+-- commit;
+
+-- 유니크 제약조건을 link에 추가
+alter table naver_news
+add constraint uq_naver_news_link unique (link);
+
